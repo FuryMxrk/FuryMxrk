@@ -26,7 +26,11 @@ Cloud Engineering: Managing and optimizing cloud-native deployments.
 ## **Currently Working On**
 
 
-Procurement Management System: Developing an automated system that leverages Google Cloud AI to optimize procurement workflows.
+Procurement Management System: Developed an automated system that leverages Google Cloud AI to optimize procurement workflows.
+
+On-Site Call tracker: Developing a status tracker for network engineers when going to site which auto fills an excel template for their times.
+
+Vehicle Booking system: Developing a vehicle booking system when engineers and cabling teams need to use the company vehicles, system incorporates an approval system along with a live chatbox and a calendar view for when a vehicle is used or when users are staying over on site.
 
 ## **Get In Touch**
 
